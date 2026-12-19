@@ -1,0 +1,532 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67492e83047b58843a31b2f8077687f2, type: 3}
+  m_Name: SpectraAssets
+  m_EditorClassIdentifier: Assembly-CSharp::Spectra.SpectraAssets
+  gateSectorPrefab: {fileID: 919132149155446097, guid: 6252763e0fde0454492fff7066da6785, type: 3}
+  gateAperturePrefab: {fileID: 919132149155446097, guid: 06dc830f74fb7994f94ebecb3e06113c, type: 3}
+  gateHubPrefab: {fileID: 919132149155446097, guid: 6f63611f7c2543b4baef1d3551c69cfe, type: 3}
+  gateRimPrefab: {fileID: 919132149155446097, guid: 1305568e5f57e0740a28c0e14ac6af87, type: 3}
+  trimMaterial: {fileID: 2100000, guid: 5daa9f31a4a69984492081604ffbfbda, type: 2}
+  glowMaterial: {fileID: 2100000, guid: b1dd427f5b5bf4145bfd29e8d275e64e, type: 2}
+  hologramMaterial: {fileID: 2100000, guid: 91cd5bfc39ecbfa4aaab4344e188be5e, type: 2}
+  shardMaterial: {fileID: 0}
+  corePrefab: {fileID: 919132149155446097, guid: f70e678273aaeb14ead200a9577010da, type: 3}
+  cockpitPrefab: {fileID: 919132149155446097, guid: 29b71233b559c784f9faefdb247329e3, type: 3}
+  coreCrystalMaterial: {fileID: 2100000, guid: dfa2868522c22dd48ada2818ca931ea3, type: 2}
+  trailMaterial: {fileID: 2100000, guid: c754b198da7995f4295246b13398ce31, type: 2}
+  particleMaterial: {fileID: 2100000, guid: bc8a2875c4b3ae54ca9c95b0d64e1a5c, type: 2}
+  menuSector:
+    id: MENU
+    title: SPECTRA
+    ruleText: 
+    protocols: 1
+    introduced: 1
+    gateCount: 14
+    gateInterval: 6.5
+    baseSpeed: 18
+    apertures: {x: 2, y: 3}
+    rotatingChance: 0
+    rotationSpeed: 14
+    turbulenceChance: 0
+    pathCurvature: 1
+    bodyMaterial: {fileID: 2100000, guid: 8dfbda0aaabfa4b4aafa24017b41389d, type: 2}
+    groundMaterial: {fileID: 2100000, guid: bbdd338ba4d38b148bb1e84b38035392, type: 2}
+    fogColor: {r: 0.55, g: 0.43, b: 0.44, a: 1}
+    fogDensity: 0.0052
+    skyTop: {r: 0.12, g: 0.14, b: 0.32, a: 1}
+    skyHorizon: {r: 1, g: 0.58, b: 0.42, a: 1}
+    skyBottom: {r: 0.25, g: 0.2, b: 0.2, a: 1}
+    sunColor: {r: 1, g: 0.68, b: 0.48, a: 1}
+    sunIntensity: 1.8
+    sunAngles: {x: 7, y: 18}
+    ambientColor: {r: 0.44, g: 0.36, b: 0.42, a: 1}
+    architectureGlow: {r: 1, g: 0.7, b: 0.48, a: 1}
+    exposure: 0.1
+    props:
+    - {fileID: 919132149155446097, guid: 93b73f3a5b5b90043b11fe7bfd50ed2c, type: 3}
+    - {fileID: 919132149155446097, guid: 07869441b6f67854eae5b1ecb426b86c, type: 3}
+    - {fileID: 919132149155446097, guid: 17d32b7558a80b744baf0dad5953800c, type: 3}
+    - {fileID: 919132149155446097, guid: 54e2adc77ff880a459d51c62c014253a, type: 3}
+    - {fileID: 919132149155446097, guid: 07fc3593d669f4443a83ea30e4ac8aa3, type: 3}
+    heroProps:
+    - {fileID: 919132149155446097, guid: b57d73af42c883b41a9db0b9b117631c, type: 3}
+    rockMaterial: {fileID: 2100000, guid: 008c56a1a05dd1543bdcde9b65d977b8, type: 2}
+    leafMaterial: {fileID: 2100000, guid: aeb44396311b79f4c9712839255fe12e, type: 2}
+    nearProps:
+    - {fileID: 919132149155446097, guid: da6b33c17b688b945b105f7b9510a120, type: 3}
+    - {fileID: 919132149155446097, guid: 280e3c1520fb12c4daab01e873679e69, type: 3}
+    - {fileID: 919132149155446097, guid: cc20c1266670d76439d1d66d3b069393, type: 3}
+    - {fileID: 919132149155446097, guid: 00cc3fb7b7674e840842ad4d873ecf9b, type: 3}
+    - {fileID: 919132149155446097, guid: cbfe95518a2595a4394937f4330bf301, type: 3}
+    farProps:
+    - {fileID: 919132149155446097, guid: 5fd3515c952141d43b92e3d670981a6b, type: 3}
+    - {fileID: 919132149155446097, guid: cbfe95518a2595a4394937f4330bf301, type: 3}
+    - {fileID: 919132149155446097, guid: da6b33c17b688b945b105f7b9510a120, type: 3}
+    floatProps:
+    - {fileID: 919132149155446097, guid: fd15bce493fa5b842bf4719a711b87e5, type: 3}
+    beamColor: {r: 1.6, g: 1, b: 0.7, a: 1}
+    density: 1
+    mountainColor: {r: 0.32, g: 0.2, b: 0.26, a: 1}
+    mountains: 1.1
+    mountainStyle: 2
+    stars: 0.25
+    clouds: 0.6
+    aurora: 0.3
+    planetSize: 0.14
+    planetColor: {r: 1, g: 0.82, b: 0.76, a: 1}
+    planetDirection: {x: 0.3, y: 0.22, z: 0.9}
+    bloom: 1.2
+    saturation: 12
+    contrast: 14
+    colorFilter: {r: 1, g: 0.96, b: 0.93, a: 1}
+    splitShadows: {r: 0.4, g: 0.42, b: 0.62, a: 1}
+    splitHighlights: {r: 0.72, g: 0.52, b: 0.4, a: 1}
+    temperature: 10
+    motesColor: {r: 1, g: 0.8, b: 0.6, a: 0.6}
+    motesRise: 0.3
+    musicBase: {fileID: 8300000, guid: 8c2fbd7de1c4cb14ab909cdb1f035159, type: 3}
+    musicDrive: {fileID: 8300000, guid: aacca9778d1a4e44db6f9c44e6b25f4f, type: 3}
+    keySemitones: 2
+  sectors:
+  - id: S1
+    title: "\u041A\u0410\u041B\u0418\u0411\u0420\u041E\u0412\u041A\u0410"
+    ruleText: "\u041F\u043E\u0434\u0441\u043A\u0430\u0437\u043A\u0430 \u0432 \u0446\u0435\u043D\u0442\u0440\u0435
+      \u0412\u0440\u0430\u0442 \u043F\u043E\u043A\u0430\u0437\u044B\u0432\u0430\u0435\u0442
+      \u043D\u0443\u0436\u043D\u044B\u0439 \u0446\u0432\u0435\u0442.\n\u0412\u043A\u043B\u044E\u0447\u0438\u0442\u0435
+      \u0435\u0433\u043E \u043D\u0430 \u041A\u041F\u041F \u0438 \u043F\u0440\u043E\u0432\u0435\u0434\u0438\u0442\u0435
+      \u042F\u0434\u0440\u043E \u0440\u0443\u043B\u0451\u043C \u0432 \u043F\u0440\u043E\u0451\u043C
+      \u0442\u043E\u0433\u043E \u0436\u0435 \u0446\u0432\u0435\u0442\u0430."
+    protocols: 1
+    introduced: 1
+    gateCount: 10
+    gateInterval: 7.6
+    baseSpeed: 15
+    apertures: {x: 1, y: 2}
+    rotatingChance: 0
+    rotationSpeed: 14
+    turbulenceChance: 0
+    pathCurvature: 0.4
+    bodyMaterial: {fileID: 2100000, guid: 8dfbda0aaabfa4b4aafa24017b41389d, type: 2}
+    groundMaterial: {fileID: 2100000, guid: bbdd338ba4d38b148bb1e84b38035392, type: 2}
+    fogColor: {r: 0.8, g: 0.74, b: 0.66, a: 1}
+    fogDensity: 0.0046
+    skyTop: {r: 0.28, g: 0.47, b: 0.8, a: 1}
+    skyHorizon: {r: 1, g: 0.85, b: 0.66, a: 1}
+    skyBottom: {r: 0.55, g: 0.5, b: 0.45, a: 1}
+    sunColor: {r: 1, g: 0.9, b: 0.74, a: 1}
+    sunIntensity: 2.4
+    sunAngles: {x: 22, y: 40}
+    ambientColor: {r: 0.58, g: 0.54, b: 0.5, a: 1}
+    architectureGlow: {r: 1, g: 0.8, b: 0.5, a: 1}
+    exposure: 0
+    props:
+    - {fileID: 919132149155446097, guid: 93b73f3a5b5b90043b11fe7bfd50ed2c, type: 3}
+    - {fileID: 919132149155446097, guid: 07869441b6f67854eae5b1ecb426b86c, type: 3}
+    - {fileID: 919132149155446097, guid: 17d32b7558a80b744baf0dad5953800c, type: 3}
+    - {fileID: 919132149155446097, guid: 54e2adc77ff880a459d51c62c014253a, type: 3}
+    - {fileID: 919132149155446097, guid: 07fc3593d669f4443a83ea30e4ac8aa3, type: 3}
+    heroProps:
+    - {fileID: 919132149155446097, guid: b57d73af42c883b41a9db0b9b117631c, type: 3}
+    rockMaterial: {fileID: 2100000, guid: 008c56a1a05dd1543bdcde9b65d977b8, type: 2}
+    leafMaterial: {fileID: 2100000, guid: aeb44396311b79f4c9712839255fe12e, type: 2}
+    nearProps:
+    - {fileID: 919132149155446097, guid: da6b33c17b688b945b105f7b9510a120, type: 3}
+    - {fileID: 919132149155446097, guid: 280e3c1520fb12c4daab01e873679e69, type: 3}
+    - {fileID: 919132149155446097, guid: cc20c1266670d76439d1d66d3b069393, type: 3}
+    - {fileID: 919132149155446097, guid: cc20c1266670d76439d1d66d3b069393, type: 3}
+    - {fileID: 919132149155446097, guid: 00cc3fb7b7674e840842ad4d873ecf9b, type: 3}
+    - {fileID: 919132149155446097, guid: cbfe95518a2595a4394937f4330bf301, type: 3}
+    farProps:
+    - {fileID: 919132149155446097, guid: 5fd3515c952141d43b92e3d670981a6b, type: 3}
+    - {fileID: 919132149155446097, guid: cbfe95518a2595a4394937f4330bf301, type: 3}
+    - {fileID: 919132149155446097, guid: da6b33c17b688b945b105f7b9510a120, type: 3}
+    floatProps:
+    - {fileID: 919132149155446097, guid: fd15bce493fa5b842bf4719a711b87e5, type: 3}
+    beamColor: {r: 1.6, g: 1.25, b: 0.7, a: 1}
+    density: 1
+    mountainColor: {r: 0.62, g: 0.46, b: 0.4, a: 1}
+    mountains: 1
+    mountainStyle: 2
+    stars: 0
+    clouds: 0.55
+    aurora: 0
+    planetSize: 0.07
+    planetColor: {r: 1, g: 0.95, b: 0.9, a: 1}
+    planetDirection: {x: -0.6, y: 0.3, z: 0.75}
+    bloom: 1
+    saturation: 10
+    contrast: 12
+    colorFilter: {r: 1, g: 0.97, b: 0.92, a: 1}
+    splitShadows: {r: 0.45, g: 0.5, b: 0.6, a: 1}
+    splitHighlights: {r: 0.62, g: 0.52, b: 0.4, a: 1}
+    temperature: 8
+    motesColor: {r: 1, g: 0.85, b: 0.5, a: 0.7}
+    motesRise: 0.25
+    musicBase: {fileID: 8300000, guid: 02d1d05fd3d3bb94baa37f542fa756ff, type: 3}
+    musicDrive: {fileID: 8300000, guid: 5fa947bb04579fa409136e9fce08ef2d, type: 3}
+    keySemitones: -3
+  - id: S2
+    title: "\u0421\u041C\u0415\u0428\u0415\u041D\u0418\u0415"
+    ruleText: "\u0414\u0432\u0430 \u0446\u0432\u0435\u0442\u0430 \u0432 \u0446\u0435\u043D\u0442\u0440\u0435
+      \u2014 \u043D\u0443\u0436\u0435\u043D \u0446\u0432\u0435\u0442 \u0440\u043E\u0432\u043D\u043E
+      \u043C\u0435\u0436\u0434\u0443 \u043D\u0438\u043C\u0438 \u043D\u0430 \u0441\u043F\u0435\u043A\u0442\u0440\u0435.\n\u041A\u0440\u0430\u0441\u043D\u044B\u0439
+      + \u0436\u0451\u043B\u0442\u044B\u0439 = \u043E\u0440\u0430\u043D\u0436\u0435\u0432\u044B\u0439.
+      \u0421\u0438\u043D\u0438\u0439 + \u0437\u0435\u043B\u0451\u043D\u044B\u0439
+      = \u0433\u043E\u043B\u0443\u0431\u043E\u0439."
+    protocols: 3
+    introduced: 2
+    gateCount: 10
+    gateInterval: 7.4
+    baseSpeed: 15.5
+    apertures: {x: 2, y: 3}
+    rotatingChance: 0
+    rotationSpeed: 14
+    turbulenceChance: 0
+    pathCurvature: 0.55
+    bodyMaterial: {fileID: 2100000, guid: 53d37e430ad11f94ba44260df871e179, type: 2}
+    groundMaterial: {fileID: 2100000, guid: 4d7fac6d97f39f24783e25088d206050, type: 2}
+    fogColor: {r: 0.2, g: 0.27, b: 0.38, a: 1}
+    fogDensity: 0.0062
+    skyTop: {r: 0.03, g: 0.06, b: 0.16, a: 1}
+    skyHorizon: {r: 0.34, g: 0.44, b: 0.66, a: 1}
+    skyBottom: {r: 0.05, g: 0.06, b: 0.1, a: 1}
+    sunColor: {r: 0.62, g: 0.76, b: 1, a: 1}
+    sunIntensity: 1.3
+    sunAngles: {x: 12, y: -30}
+    ambientColor: {r: 0.22, g: 0.28, b: 0.4, a: 1}
+    architectureGlow: {r: 0.3, g: 0.7, b: 1, a: 1}
+    exposure: 0.2
+    props:
+    - {fileID: 919132149155446097, guid: 93b73f3a5b5b90043b11fe7bfd50ed2c, type: 3}
+    - {fileID: 919132149155446097, guid: 07869441b6f67854eae5b1ecb426b86c, type: 3}
+    - {fileID: 919132149155446097, guid: 17d32b7558a80b744baf0dad5953800c, type: 3}
+    - {fileID: 919132149155446097, guid: 54e2adc77ff880a459d51c62c014253a, type: 3}
+    - {fileID: 919132149155446097, guid: 07fc3593d669f4443a83ea30e4ac8aa3, type: 3}
+    heroProps:
+    - {fileID: 919132149155446097, guid: b57d73af42c883b41a9db0b9b117631c, type: 3}
+    rockMaterial: {fileID: 2100000, guid: 9c0172288b7d36b489f733e127a3d631, type: 2}
+    leafMaterial: {fileID: 2100000, guid: aeb44396311b79f4c9712839255fe12e, type: 2}
+    nearProps:
+    - {fileID: 919132149155446097, guid: 8ba1c4e79bd8f114b8aa2b5171ad3003, type: 3}
+    - {fileID: 919132149155446097, guid: 1ceb0838848cd614591188327822ed89, type: 3}
+    - {fileID: 919132149155446097, guid: 664f9e166323a9948bad3e449c395de9, type: 3}
+    - {fileID: 919132149155446097, guid: 8ba1c4e79bd8f114b8aa2b5171ad3003, type: 3}
+    - {fileID: 919132149155446097, guid: 664f9e166323a9948bad3e449c395de9, type: 3}
+    farProps:
+    - {fileID: 919132149155446097, guid: 664f9e166323a9948bad3e449c395de9, type: 3}
+    - {fileID: 919132149155446097, guid: 8ba1c4e79bd8f114b8aa2b5171ad3003, type: 3}
+    - {fileID: 919132149155446097, guid: 664f9e166323a9948bad3e449c395de9, type: 3}
+    floatProps:
+    - {fileID: 919132149155446097, guid: fd15bce493fa5b842bf4719a711b87e5, type: 3}
+    beamColor: {r: 0.45, g: 0.9, b: 1.7, a: 1}
+    density: 1.1
+    mountainColor: {r: 0.07, g: 0.09, b: 0.15, a: 1}
+    mountains: 1.2
+    mountainStyle: 1
+    stars: 0.45
+    clouds: 0.85
+    aurora: 0.55
+    planetSize: 0
+    planetColor: {r: 0.8, g: 0.7, b: 1, a: 1}
+    planetDirection: {x: -0.5, y: 0.35, z: 0.8}
+    bloom: 1.25
+    saturation: 6
+    contrast: 18
+    colorFilter: {r: 0.92, g: 0.97, b: 1.05, a: 1}
+    splitShadows: {r: 0.35, g: 0.45, b: 0.66, a: 1}
+    splitHighlights: {r: 0.5, g: 0.56, b: 0.62, a: 1}
+    temperature: -12
+    motesColor: {r: 0.55, g: 0.8, b: 1, a: 0.6}
+    motesRise: -1.4
+    musicBase: {fileID: 8300000, guid: 6de6dc6986a551e4eacf9809686d2cac, type: 3}
+    musicDrive: {fileID: 8300000, guid: d92308e80cf077045990ed6708971336, type: 3}
+    keySemitones: 1
+  - id: S3
+    title: "\u0420\u0418\u0422\u041C"
+    ruleText: "\u0422\u0440\u0438 \u0446\u0432\u0435\u0442\u0430 \u0448\u0430\u0433\u0430\u044E\u0442
+      \u043F\u043E \u0441\u043F\u0435\u043A\u0442\u0440\u0443 \u2014 \u043F\u0440\u043E\u0434\u043E\u043B\u0436\u0438\u0442\u0435
+      \u0440\u0438\u0442\u043C \u043D\u0430 \u043E\u0434\u0438\u043D \u0448\u0430\u0433.\n\u041D\u0435\u043A\u043E\u0442\u043E\u0440\u044B\u0435
+      \u0412\u0440\u0430\u0442\u0430 \u043C\u0435\u0434\u043B\u0435\u043D\u043D\u043E
+      \u0432\u0440\u0430\u0449\u0430\u044E\u0442\u0441\u044F."
+    protocols: 7
+    introduced: 4
+    gateCount: 11
+    gateInterval: 7.2
+    baseSpeed: 16
+    apertures: {x: 2, y: 3}
+    rotatingChance: 0.15
+    rotationSpeed: 7
+    turbulenceChance: 0.05
+    pathCurvature: 0.6
+    bodyMaterial: {fileID: 2100000, guid: e42c1f3c54fc2ed488f1bc878eaab999, type: 2}
+    groundMaterial: {fileID: 2100000, guid: e96962b4e37c323468dd3787815f049a, type: 2}
+    fogColor: {r: 0.44, g: 0.3, b: 0.2, a: 1}
+    fogDensity: 0.0056
+    skyTop: {r: 0.16, g: 0.1, b: 0.09, a: 1}
+    skyHorizon: {r: 1, g: 0.58, b: 0.28, a: 1}
+    skyBottom: {r: 0.2, g: 0.12, b: 0.08, a: 1}
+    sunColor: {r: 1, g: 0.68, b: 0.42, a: 1}
+    sunIntensity: 2.1
+    sunAngles: {x: 9, y: 70}
+    ambientColor: {r: 0.44, g: 0.32, b: 0.25, a: 1}
+    architectureGlow: {r: 1, g: 0.56, b: 0.2, a: 1}
+    exposure: 0
+    props:
+    - {fileID: 919132149155446097, guid: 93b73f3a5b5b90043b11fe7bfd50ed2c, type: 3}
+    - {fileID: 919132149155446097, guid: 07869441b6f67854eae5b1ecb426b86c, type: 3}
+    - {fileID: 919132149155446097, guid: 17d32b7558a80b744baf0dad5953800c, type: 3}
+    - {fileID: 919132149155446097, guid: 54e2adc77ff880a459d51c62c014253a, type: 3}
+    - {fileID: 919132149155446097, guid: 07fc3593d669f4443a83ea30e4ac8aa3, type: 3}
+    - {fileID: 919132149155446097, guid: 9471101c1950577439df61826faf8193, type: 3}
+    heroProps:
+    - {fileID: 919132149155446097, guid: 9471101c1950577439df61826faf8193, type: 3}
+    - {fileID: 919132149155446097, guid: b57d73af42c883b41a9db0b9b117631c, type: 3}
+    rockMaterial: {fileID: 2100000, guid: 6fd315988248a194b9f1f22de2997f45, type: 2}
+    leafMaterial: {fileID: 2100000, guid: aeb44396311b79f4c9712839255fe12e, type: 2}
+    nearProps:
+    - {fileID: 919132149155446097, guid: b7d76206dadfb0c48b9e7e706f1b677f, type: 3}
+    - {fileID: 919132149155446097, guid: 9b57cadcb4d2ebb489184ed85b7cc62b, type: 3}
+    - {fileID: 919132149155446097, guid: 00cc3fb7b7674e840842ad4d873ecf9b, type: 3}
+    - {fileID: 919132149155446097, guid: d530b6dfe2876034fbb81b2658fb588d, type: 3}
+    farProps:
+    - {fileID: 919132149155446097, guid: 68f756aff8fcbaf4a8416785ab6f225c, type: 3}
+    - {fileID: 919132149155446097, guid: 9b57cadcb4d2ebb489184ed85b7cc62b, type: 3}
+    - {fileID: 919132149155446097, guid: d530b6dfe2876034fbb81b2658fb588d, type: 3}
+    - {fileID: 919132149155446097, guid: 68f756aff8fcbaf4a8416785ab6f225c, type: 3}
+    floatProps:
+    - {fileID: 919132149155446097, guid: fd15bce493fa5b842bf4719a711b87e5, type: 3}
+    beamColor: {r: 1.8, g: 0.9, b: 0.4, a: 1}
+    density: 1
+    mountainColor: {r: 0.24, g: 0.13, b: 0.09, a: 1}
+    mountains: 1
+    mountainStyle: 3
+    stars: 0
+    clouds: 0.3
+    aurora: 0.2
+    planetSize: 0.12
+    planetColor: {r: 1, g: 0.6, b: 0.35, a: 1}
+    planetDirection: {x: -0.3, y: 0.2, z: 0.9}
+    bloom: 1.2
+    saturation: 10
+    contrast: 16
+    colorFilter: {r: 1.05, g: 0.95, b: 0.86, a: 1}
+    splitShadows: {r: 0.4, g: 0.45, b: 0.55, a: 1}
+    splitHighlights: {r: 0.7, g: 0.5, b: 0.3, a: 1}
+    temperature: 15
+    motesColor: {r: 1, g: 0.55, b: 0.2, a: 0.9}
+    motesRise: 1.6
+    musicBase: {fileID: 8300000, guid: ab275824971c15c49b75b2a3474bd7b3, type: 3}
+    musicDrive: {fileID: 8300000, guid: c91de0f56ed78044fbdab0e2109f01fd, type: 3}
+    keySemitones: 4
+  - id: S4
+    title: "\u0418\u041D\u0412\u0415\u0420\u0421\u0418\u042F"
+    ruleText: "\u0422\u0451\u043C\u043D\u044B\u0439 \u0446\u0435\u043D\u0442\u0440
+      \u0432 \u0446\u0432\u0435\u0442\u043D\u043E\u043C \u043A\u043E\u043B\u044C\u0446\u0435
+      \u2014 \u043D\u0443\u0436\u0435\u043D \u043F\u0440\u043E\u0442\u0438\u0432\u043E\u043F\u043E\u043B\u043E\u0436\u043D\u044B\u0439
+      \u0446\u0432\u0435\u0442: 1\u21947, 2\u21946, 3\u21945, 4\u21944.\n\u0417\u043D\u0430\u043A
+      \xAB?\xBB \u2014 \u043F\u0440\u043E\u0441\u0442\u043E \u043E\u0441\u0442\u0430\u0432\u044C\u0442\u0435
+      \u0446\u0432\u0435\u0442, \u0441 \u043A\u043E\u0442\u043E\u0440\u044B\u043C
+      \u043F\u0440\u043E\u0448\u043B\u0438 \u043F\u0440\u043E\u0448\u043B\u044B\u0435
+      \u0412\u0440\u0430\u0442\u0430."
+    protocols: 25
+    introduced: 24
+    gateCount: 11
+    gateInterval: 7.2
+    baseSpeed: 16.5
+    apertures: {x: 2, y: 3}
+    rotatingChance: 0.12
+    rotationSpeed: 7
+    turbulenceChance: 0.05
+    pathCurvature: 0.6
+    bodyMaterial: {fileID: 2100000, guid: f03ad0ed0ad067a479cc2ce9e48e9deb, type: 2}
+    groundMaterial: {fileID: 2100000, guid: 8d21d65e8b41e764a83bdc4446568de6, type: 2}
+    fogColor: {r: 0.5, g: 0.66, b: 0.74, a: 1}
+    fogDensity: 0.005
+    skyTop: {r: 0.06, g: 0.24, b: 0.46, a: 1}
+    skyHorizon: {r: 0.78, g: 0.93, b: 0.97, a: 1}
+    skyBottom: {r: 0.3, g: 0.42, b: 0.48, a: 1}
+    sunColor: {r: 1, g: 0.97, b: 0.92, a: 1}
+    sunIntensity: 2.2
+    sunAngles: {x: 30, y: -60}
+    ambientColor: {r: 0.44, g: 0.56, b: 0.62, a: 1}
+    architectureGlow: {r: 0.3, g: 1, b: 0.9, a: 1}
+    exposure: -0.1
+    props:
+    - {fileID: 919132149155446097, guid: 93b73f3a5b5b90043b11fe7bfd50ed2c, type: 3}
+    - {fileID: 919132149155446097, guid: 07869441b6f67854eae5b1ecb426b86c, type: 3}
+    - {fileID: 919132149155446097, guid: 17d32b7558a80b744baf0dad5953800c, type: 3}
+    - {fileID: 919132149155446097, guid: 54e2adc77ff880a459d51c62c014253a, type: 3}
+    - {fileID: 919132149155446097, guid: 07fc3593d669f4443a83ea30e4ac8aa3, type: 3}
+    - {fileID: 919132149155446097, guid: c408c0db586da154e928a00a08630cef, type: 3}
+    heroProps:
+    - {fileID: 919132149155446097, guid: c408c0db586da154e928a00a08630cef, type: 3}
+    - {fileID: 919132149155446097, guid: b57d73af42c883b41a9db0b9b117631c, type: 3}
+    rockMaterial: {fileID: 2100000, guid: 846e7cf92e643fa4b9985944b8f18961, type: 2}
+    leafMaterial: {fileID: 2100000, guid: aeb44396311b79f4c9712839255fe12e, type: 2}
+    nearProps:
+    - {fileID: 919132149155446097, guid: c2619bd43a25d4e4aa71fe242d1525b0, type: 3}
+    - {fileID: 919132149155446097, guid: f6d6204aadc75f54fa687d50254821cb, type: 3}
+    - {fileID: 919132149155446097, guid: 1ceb0838848cd614591188327822ed89, type: 3}
+    - {fileID: 919132149155446097, guid: 125c777c00e2e704d8b3623dce6e1193, type: 3}
+    - {fileID: 919132149155446097, guid: c2619bd43a25d4e4aa71fe242d1525b0, type: 3}
+    farProps:
+    - {fileID: 919132149155446097, guid: c2619bd43a25d4e4aa71fe242d1525b0, type: 3}
+    - {fileID: 919132149155446097, guid: 125c777c00e2e704d8b3623dce6e1193, type: 3}
+    - {fileID: 919132149155446097, guid: f6d6204aadc75f54fa687d50254821cb, type: 3}
+    floatProps:
+    - {fileID: 919132149155446097, guid: 07cb7f73763c96c4b8091af2eb6edd65, type: 3}
+    beamColor: {r: 0.6, g: 1.4, b: 1.5, a: 1}
+    density: 1
+    mountainColor: {r: 0.52, g: 0.66, b: 0.76, a: 1}
+    mountains: 1.3
+    mountainStyle: 1.4
+    stars: 0.2
+    clouds: 0.4
+    aurora: 0.85
+    planetSize: 0.18
+    planetColor: {r: 0.75, g: 0.95, b: 1, a: 1}
+    planetDirection: {x: 0.5, y: 0.3, z: 0.8}
+    bloom: 1.1
+    saturation: 4
+    contrast: 10
+    colorFilter: {r: 0.95, g: 1.02, b: 1.05, a: 1}
+    splitShadows: {r: 0.4, g: 0.5, b: 0.6, a: 1}
+    splitHighlights: {r: 0.55, g: 0.6, b: 0.62, a: 1}
+    temperature: -15
+    motesColor: {r: 0.9, g: 0.97, b: 1, a: 0.8}
+    motesRise: -0.6
+    musicBase: {fileID: 8300000, guid: e6843aee8edb2104ab8576f42cbe9d85, type: 3}
+    musicDrive: {fileID: 8300000, guid: 03edcbc619c99284c878ccbc9d66fdf1, type: 3}
+    keySemitones: -2
+  - id: S5
+    title: "\u041F\u0420\u0418\u0417\u041C\u0410"
+    ruleText: "\u0424\u0438\u043D\u0430\u043B: \u0432\u0441\u0435 \u043F\u0440\u0430\u0432\u0438\u043B\u0430
+      \u0432\u043C\u0435\u0441\u0442\u0435. \u041D\u0435 \u0441\u043F\u0435\u0448\u0438\u0442\u0435
+      \u2014 \u043F\u043E\u0434\u0441\u043A\u0430\u0437\u043A\u0430 \u043F\u043E\u044F\u0432\u0438\u0442\u0441\u044F,\n\u0435\u0441\u043B\u0438
+      \u0446\u0432\u0435\u0442 \u0432\u044B\u0431\u0440\u0430\u043D \u043D\u0435\u0432\u0435\u0440\u043D\u043E.
+      \u041F\u0440\u043E\u0439\u0434\u0438\u0442\u0435 \u041F\u0440\u0438\u0437\u043C\u0443!"
+    protocols: 31
+    introduced: 0
+    gateCount: 12
+    gateInterval: 6.8
+    baseSpeed: 17
+    apertures: {x: 2, y: 3}
+    rotatingChance: 0.18
+    rotationSpeed: 8
+    turbulenceChance: 0.1
+    pathCurvature: 0.7
+    bodyMaterial: {fileID: 2100000, guid: 8d14865011f0af24aaa4401dd8cafa37, type: 2}
+    groundMaterial: {fileID: 2100000, guid: 99e808f6c45f8344290ab75a9698e4d4, type: 2}
+    fogColor: {r: 0.07, g: 0.05, b: 0.1, a: 1}
+    fogDensity: 0.0046
+    skyTop: {r: 0.02, g: 0.01, b: 0.05, a: 1}
+    skyHorizon: {r: 0.28, g: 0.12, b: 0.38, a: 1}
+    skyBottom: {r: 0.02, g: 0.02, b: 0.03, a: 1}
+    sunColor: {r: 0.8, g: 0.6, b: 1, a: 1}
+    sunIntensity: 1.1
+    sunAngles: {x: 6, y: 10}
+    ambientColor: {r: 0.22, g: 0.16, b: 0.28, a: 1}
+    architectureGlow: {r: 0.85, g: 0.55, b: 1, a: 1}
+    exposure: 0.3
+    props:
+    - {fileID: 919132149155446097, guid: 93b73f3a5b5b90043b11fe7bfd50ed2c, type: 3}
+    - {fileID: 919132149155446097, guid: 07869441b6f67854eae5b1ecb426b86c, type: 3}
+    - {fileID: 919132149155446097, guid: 17d32b7558a80b744baf0dad5953800c, type: 3}
+    - {fileID: 919132149155446097, guid: 54e2adc77ff880a459d51c62c014253a, type: 3}
+    - {fileID: 919132149155446097, guid: 07fc3593d669f4443a83ea30e4ac8aa3, type: 3}
+    - {fileID: 919132149155446097, guid: c408c0db586da154e928a00a08630cef, type: 3}
+    heroProps:
+    - {fileID: 919132149155446097, guid: 5f59a83d20f6a904b88582bbc6a8819a, type: 3}
+    - {fileID: 919132149155446097, guid: b57d73af42c883b41a9db0b9b117631c, type: 3}
+    rockMaterial: {fileID: 2100000, guid: 42f2c291ecdfd8046ac0eab9bb203984, type: 2}
+    leafMaterial: {fileID: 2100000, guid: aeb44396311b79f4c9712839255fe12e, type: 2}
+    nearProps:
+    - {fileID: 919132149155446097, guid: 0b3e1289b8529a84282119875d07abb1, type: 3}
+    - {fileID: 919132149155446097, guid: 84c5b3cb48195be49a5b1671a3568b2d, type: 3}
+    - {fileID: 919132149155446097, guid: 1ceb0838848cd614591188327822ed89, type: 3}
+    - {fileID: 919132149155446097, guid: 0b3e1289b8529a84282119875d07abb1, type: 3}
+    farProps:
+    - {fileID: 919132149155446097, guid: 1c9098ece77ad76478235ae25a192fe9, type: 3}
+    - {fileID: 919132149155446097, guid: 84c5b3cb48195be49a5b1671a3568b2d, type: 3}
+    - {fileID: 919132149155446097, guid: 0b3e1289b8529a84282119875d07abb1, type: 3}
+    - {fileID: 919132149155446097, guid: 1c9098ece77ad76478235ae25a192fe9, type: 3}
+    floatProps:
+    - {fileID: 919132149155446097, guid: 40603a03709795744a23bb406593222a, type: 3}
+    - {fileID: 919132149155446097, guid: 07cb7f73763c96c4b8091af2eb6edd65, type: 3}
+    - {fileID: 919132149155446097, guid: 40603a03709795744a23bb406593222a, type: 3}
+    beamColor: {r: 1.2, g: 0.7, b: 1.8, a: 1}
+    density: 1.1
+    mountainColor: {r: 0.03, g: 0.02, b: 0.06, a: 1}
+    mountains: 1.2
+    mountainStyle: 3
+    stars: 1.5
+    clouds: 0.1
+    aurora: 1
+    planetSize: 0.3
+    planetColor: {r: 0.85, g: 0.6, b: 1, a: 1}
+    planetDirection: {x: -0.4, y: 0.3, z: 0.85}
+    bloom: 1.6
+    saturation: 18
+    contrast: 20
+    colorFilter: {r: 1, g: 0.95, b: 1.05, a: 1}
+    splitShadows: {r: 0.5, g: 0.4, b: 0.66, a: 1}
+    splitHighlights: {r: 0.56, g: 0.5, b: 0.6, a: 1}
+    temperature: 0
+    motesColor: {r: 0.95, g: 0.85, b: 1, a: 0.7}
+    motesRise: 0.4
+    musicBase: {fileID: 8300000, guid: 703ac866239533049a5b91493508689f, type: 3}
+    musicDrive: {fileID: 8300000, guid: 686935ef9037713418d39ff30e092f42, type: 3}
+    keySemitones: 5
+  skyMaterial: {fileID: 2100000, guid: 9714ed3dac4f33b479f871ce9b20c50d, type: 2}
+  veilPrefab: {fileID: 0}
+  lightBeamPrefab: {fileID: 919132149155446097, guid: 48cee11b47b642a4c88a86677df7da6a, type: 3}
+  beamMaterial: {fileID: 2100000, guid: fcf0f2359a9437b4da6d8e189277608f, type: 2}
+  menuBase: {fileID: 8300000, guid: 8c2fbd7de1c4cb14ab909cdb1f035159, type: 3}
+  menuDrive: {fileID: 8300000, guid: aacca9778d1a4e44db6f9c44e6b25f4f, type: 3}
+  resultsBase: {fileID: 8300000, guid: a8ef5e39f137db0498f27994339116f1, type: 3}
+  resultsDrive: {fileID: 8300000, guid: e42adb46266a43041a41f87f91ba6e8e, type: 3}
+  chimes:
+  - {fileID: 8300000, guid: 3c37cfafef2acbe47b5549903d63b5b3, type: 3}
+  - {fileID: 8300000, guid: 61744df169a0ae64d80f07c468bd6ca8, type: 3}
+  - {fileID: 8300000, guid: ae2ff4592cad74747b2d2b79f48a1e47, type: 3}
+  - {fileID: 8300000, guid: 6d3c149e91bd8c74986c7164d1707bc7, type: 3}
+  - {fileID: 8300000, guid: eb95ce4d46bec8a479d1a9746f319d87, type: 3}
+  - {fileID: 8300000, guid: ab093ebb4c11ed247b93072e39852eea, type: 3}
+  - {fileID: 8300000, guid: ee5f8ee1eeb7a224893799eb3c8a4920, type: 3}
+  gatePassWhoosh: {fileID: 8300000, guid: 07ca2d04056f1494da5e872261c3f23c, type: 3}
+  crash: {fileID: 8300000, guid: 956b0f3bc103d6e4ba7861fc976d8a17, type: 3}
+  wrongColor: {fileID: 8300000, guid: 8ae2fa43cb55f56439adddd00bcd3c95, type: 3}
+  gearShift: {fileID: 8300000, guid: 6c542c92f73db3648b5e365a5d5b52b9, type: 3}
+  resonance: {fileID: 8300000, guid: 5f58ccdba2213724e8cb120dfe4ed904, type: 3}
+  integrityWarning: {fileID: 8300000, guid: 8b41d826b10a97848bcbe8bdfe10bdf3, type: 3}
+  engineLoop: {fileID: 8300000, guid: 0fc556d53ed603948adbf82980ebea62, type: 3}
+  windLoop: {fileID: 8300000, guid: 59b27f2829393f24eb89ee49070f76bb, type: 3}
+  turbulenceLoop: {fileID: 8300000, guid: a9b63a88bbb83994d86296ca6f21155a, type: 3}
+  uiMove: {fileID: 8300000, guid: 51adfb63d67107f4e922e3c3130903c7, type: 3}
+  uiSelect: {fileID: 8300000, guid: 8c0427d6eedcba848a61f2346d47c3f2, type: 3}
+  uiBack: {fileID: 8300000, guid: 68d73c7c50e222946a0aacec1bb2c825, type: 3}
+  uiStart: {fileID: 8300000, guid: f1ef132977da99e43ad228fba239f6e3, type: 3}
+  countdownTick: {fileID: 8300000, guid: 483fbecd9a0edb641aa337064e46944b, type: 3}
+  countdownGo: {fileID: 8300000, guid: f844441699f820e4bb3d53d5645e70aa, type: 3}
+  hintAppear: {fileID: 8300000, guid: ee1a8a48048901142bca285e848b83ed, type: 3}
+  stingerSectorStart: {fileID: 8300000, guid: 0ef3c066084c1134998b2b9a363c0647, type: 3}
+  stingerSectorClear: {fileID: 8300000, guid: 27d2eeed419629c43b9f8d3c3aa8f067, type: 3}
+  stingerFailure: {fileID: 8300000, guid: c84e89d792de3284d8ea7a0e86a7bf4f, type: 3}
+  stingerRunComplete: {fileID: 8300000, guid: cb32e19df64c8114482c12f49d8d1ab8, type: 3}
+  displayFont: {fileID: 11400000, guid: 154295001c941b548a91d451a9fd8df2, type: 2}
+  bodyFont: {fileID: 11400000, guid: 0e9321a459559c448a78d2ba1649ff09, type: 2}
+  panelSprite: {fileID: 0}
+  glowSprite: {fileID: 0}
+  circleSprite: {fileID: 0}
+  ringSprite: {fileID: 0}
+  g29Reader: {fileID: 11400000, guid: 8268bb9eff5a1954492cd4817fb37528, type: 2}

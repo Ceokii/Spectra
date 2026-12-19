@@ -1,0 +1,44 @@
+# Unity caches, builds and per-user data
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/ProfilerCaptures/
+/.utmp/
+*.apk
+*.aab
+*.unitypackage
+*.log
+*.tmp
+*.blend[0-9]*
+__pycache__/
+*.pyc
+# Editor files
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.suo
+*.pidb
+*.booproj
+*.userprefs
+.DS_Store
+Thumbs.db
+# Machine-specific settings and secrets
+BhapticsSettings.asset
+BhapticsSettings.asset.meta
+.env
+.env.*
+*.pfx
+*.pem
+*.key
+*.jks
+*.keystore
